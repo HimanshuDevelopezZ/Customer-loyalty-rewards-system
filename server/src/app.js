@@ -2,6 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import { createAuthRouter } from './routes/auth.js';
 import { createCustomerRouter } from './routes/customer.js';
+import { createOwnerRouter } from './routes/owner.js';
 
 /**
  * Create the Express application with an injected SQLite database instance.
@@ -18,6 +19,7 @@ export function createApp(db) {
 
   app.use('/api/auth', createAuthRouter(db));
   app.use('/api/customer', createCustomerRouter(db));
+  app.use('/api/owner', createOwnerRouter(db));
 
   app.use((err, _req, res, _next) => {
     console.error(err);
