@@ -3,6 +3,7 @@ import { LogOut, PackageCheck, ShieldCheck, User } from 'lucide-react';
 import { apiRequest, getToken, setToken } from './api.js';
 import { AuthView } from './components/AuthView.jsx';
 import { CustomerPortal } from './components/CustomerPortal.jsx';
+import { OwnerDashboard } from './components/OwnerDashboard.jsx';
 import { Toast } from './components/Toast.jsx';
 
 export default function App() {
@@ -107,9 +108,7 @@ export default function App() {
         </header>
 
         {user.role === 'owner' ? (
-          <div className="neu-card" style={{ padding: '2rem', textAlign: 'center' }}>
-            Factory Owner Dashboard coming in Step 7!
-          </div>
+          <OwnerDashboard notify={notify} />
         ) : (
           <CustomerPortal user={user} onUserUpdate={setUser} notify={notify} />
         )}
