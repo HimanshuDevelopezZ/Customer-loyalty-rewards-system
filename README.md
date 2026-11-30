@@ -1,4 +1,4 @@
-# BoxPerk — Customer Loyalty Rewards System
+# Himanshu — Customer Loyalty Rewards System
 
 A full-stack loyalty rewards platform for a factory that sells physical products in boxes. Customers prove purchase using unique, HMAC-signed single-use codes printed inside each box, earn loyalty points, and redeem rewards—while the factory owner generates batches, monitors redemptions, revokes compromised codes, and prevents fraud.
 

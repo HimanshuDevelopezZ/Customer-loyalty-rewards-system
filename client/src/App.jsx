@@ -44,7 +44,7 @@ export default function App() {
   if (booting) {
     return (
       <div className="app-shell" style={{ textAlign: 'center', paddingTop: '20vh', color: 'var(--text-secondary)' }}>
-        Loading BoxPerk...
+        Loading Himanshu...
       </div>
     );
   }
@@ -76,20 +76,19 @@ export default function App() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
             <div
-              className="neu-pill"
+              className="neu-pill neu-brand-badge"
               style={{
                 width: 42,
                 height: 42,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: 'var(--accent)',
               }}
             >
               <PackageCheck size={20} />
             </div>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.15rem', letterSpacing: '-0.02em' }}>BoxPerk</div>
+              <div style={{ fontWeight: 800, fontSize: '1.15rem', letterSpacing: '-0.02em' }}>Himanshu</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
                 {user.role === 'owner' ? 'Factory Owner Console' : 'Customer Loyalty Portal'}
               </div>

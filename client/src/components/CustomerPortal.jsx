@@ -122,7 +122,8 @@ export function CustomerPortal({ user, onUserUpdate, notify }) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: 'var(--accent)',
+                background: 'var(--yellow-soft)',
+                color: 'var(--yellow-ink)',
               }}
             >
               <Sparkles size={24} />
@@ -140,7 +141,7 @@ export function CustomerPortal({ user, onUserUpdate, notify }) {
                   height: '100%',
                   width: `${Math.max(6, tierProgress)}%`,
                   borderRadius: 999,
-                  background: 'linear-gradient(90deg, #5a78ff, #10b981)',
+                  background: 'linear-gradient(90deg, #2563eb, #facc15)',
                   transition: 'width 0.65s var(--ease-spring)',
                 }}
               />

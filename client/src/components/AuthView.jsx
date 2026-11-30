@@ -50,21 +50,20 @@ export function AuthView({ onAuthSuccess, notify }) {
       <div className="neu-card animate-scale-in" style={{ width: '100%', maxWidth: 460, padding: '2.25rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1.5rem' }}>
           <div
-            className="neu-pill"
+            className="neu-pill neu-brand-badge"
             style={{
               width: 48,
               height: 48,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: 'var(--accent)',
             }}
           >
             <PackageCheck size={24} />
           </div>
           <div>
             <h1 style={{ margin: 0, fontSize: '1.55rem', fontWeight: 800, letterSpacing: '-0.02em' }}>
-              BoxPerk
+              Himanshu
             </h1>
             <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
               Factory Loyalty &amp; Box Verification

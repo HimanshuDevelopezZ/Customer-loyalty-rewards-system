@@ -1,18 +1,22 @@
 :root {
-  --bg-base: #e6ebf2;
-  --bg-elevated: #ecf0f6;
-  --shadow-dark: #c5cdd9;
+  --bg-base: #eaf0f8;
+  --bg-elevated: #f1f5fb;
+  --shadow-dark: #c5d0e0;
   --shadow-light: #ffffff;
-  --text-primary: #1e293b;
-  --text-secondary: #526075;
-  --text-muted: #7b889c;
-  --accent: #4f6ef7;
-  --accent-soft: #e0e7ff;
-  --accent-dark: #3b56d9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --accent-dark: #1d4ed8;
+  --yellow: #facc15;
+  --yellow-deep: #eab308;
+  --yellow-soft: #fef9c3;
+  --yellow-ink: #713f12;
   --success: #10b981;
   --success-soft: #d1fae5;
-  --warning: #f59e0b;
-  --warning-soft: #fef3c7;
+  --warning: #eab308;
+  --warning-soft: #fef9c3;
   --danger: #ef4444;
   --danger-soft: #fee2e2;
   --radius-sm: 12px;
@@ -165,23 +169,31 @@ body {
 }
 
 .neu-btn-primary {
-  background: linear-gradient(135deg, #5a78ff 0%, #425ee8 100%);
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
   color: #ffffff;
   box-shadow:
-    6px 6px 14px rgba(66, 94, 232, 0.32),
+    6px 6px 14px rgba(37, 99, 235, 0.32),
     -5px -5px 12px var(--shadow-light);
 }
 
 .neu-btn-primary:hover:not(:disabled) {
   box-shadow:
-    8px 8px 18px rgba(66, 94, 232, 0.4),
+    8px 8px 18px rgba(37, 99, 235, 0.42),
     -6px -6px 14px var(--shadow-light);
 }
 
 .neu-btn-primary:active:not(:disabled) {
   box-shadow:
-    inset 3px 3px 8px rgba(30, 45, 130, 0.45),
+    inset 3px 3px 8px rgba(20, 45, 120, 0.45),
     inset -2px -2px 6px rgba(255, 255, 255, 0.2);
+}
+
+.neu-brand-badge {
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 62%, #facc15 100%);
+  color: #ffffff;
+  box-shadow:
+    5px 5px 12px rgba(37, 99, 235, 0.26),
+    -4px -4px 10px var(--shadow-light);
 }
 
 .neu-btn-danger {
