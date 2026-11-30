@@ -63,7 +63,7 @@ export function AuthView({ onAuthSuccess, notify }) {
           </div>
           <div>
             <h1 style={{ margin: 0, fontSize: '1.55rem', fontWeight: 800, letterSpacing: '-0.02em' }}>
-              Himanshu
+              BoxPerk
             </h1>
             <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
               Factory Loyalty &amp; Box Verification
@@ -99,7 +99,7 @@ export function AuthView({ onAuthSuccess, notify }) {
               <input
                 className="neu-input"
                 type="text"
-                placeholder="Priya Sharma"
+                placeholder="Himanshu"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 required
@@ -154,10 +154,10 @@ export function AuthView({ onAuthSuccess, notify }) {
             <Sparkles size={15} color="var(--accent)" /> Quick Demo Credentials
           </div>
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
-            <button type="button" className="neu-btn neu-btn-sm" onClick={() => fillDemo('customer')}>
+            <button type="button" className="neu-btn neu-btn-sm neu-btn-primary" onClick={() => fillDemo('customer')}>
               Demo Customer
             </button>
-            <button type="button" className="neu-btn neu-btn-sm" onClick={() => fillDemo('owner')}>
+            <button type="button" className="neu-btn neu-btn-sm neu-btn-yellow" onClick={() => fillDemo('owner')}>
               <ShieldCheck size={14} /> Demo Factory Owner
             </button>
           </div>

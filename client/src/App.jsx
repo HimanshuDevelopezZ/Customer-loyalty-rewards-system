@@ -44,7 +44,7 @@ export default function App() {
   if (booting) {
     return (
       <div className="app-shell" style={{ textAlign: 'center', paddingTop: '20vh', color: 'var(--text-secondary)' }}>
-        Loading Himanshu...
+        Loading BoxPerk...
       </div>
     );
   }
@@ -88,7 +88,7 @@ export default function App() {
               <PackageCheck size={20} />
             </div>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.15rem', letterSpacing: '-0.02em' }}>Himanshu</div>
+              <div style={{ fontWeight: 800, fontSize: '1.15rem', letterSpacing: '-0.02em' }}>BoxPerk</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
                 {user.role === 'owner' ? 'Factory Owner Console' : 'Customer Loyalty Portal'}
               </div>
@@ -96,11 +96,22 @@ export default function App() {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
-            <div className="neu-inset" style={{ padding: '0.45rem 0.9rem', display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.84rem', fontWeight: 600 }}>
+            <div
+              className="neu-inset"
+              style={{
+                padding: '0.45rem 0.9rem',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '0.45rem',
+                fontSize: '0.84rem',
+                fontWeight: 600,
+                background: 'linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(254, 240, 138, 0.55))',
+              }}
+            >
               {user.role === 'owner' ? <ShieldCheck size={15} color="var(--accent)" /> : <User size={15} color="var(--accent)" />}
               <span>{user.name}</span>
             </div>
-            <button type="button" className="neu-btn neu-btn-sm" onClick={handleLogout}>
+            <button type="button" className="neu-btn neu-btn-sm neu-btn-yellow" onClick={handleLogout}>
               <LogOut size={15} /> Sign Out
             </button>
           </div>

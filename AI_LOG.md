@@ -22,7 +22,7 @@ This log documents key prompts, architectural decisions, and instances where AI 
 
 5. **Step 5 & 6 — Neumorphism UI, Smooth Motions & Customer Portal**
    - *Prompt*: Create a Neumorphism design system with smooth spring transitions, `Plus Jakarta Sans` + `JetBrains Mono` typography, and the customer portal.
-   - *Outcome*: Built `neumorphism.css`, `AuthView.jsx`, and `CustomerPortal.jsx`.
+   - *Outcome*: Built `style.css`, `AuthView.jsx`, and `CustomerPortal.jsx`.
 
 6. **Step 7 — Factory Owner Dashboard**
    - *Prompt*: Build the owner console with KPI cards, batch code generator with clipboard copy, code revocation search, fulfillment queue, and security audit feed.

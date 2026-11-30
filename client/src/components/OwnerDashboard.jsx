@@ -286,7 +286,7 @@ export function OwnerDashboard({ notify }) {
                   <span style={{ fontSize: '0.85rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                     <CheckCircle2 size={16} color="var(--success)" /> Printable Box Codes ({generatedCodes.length})
                   </span>
-                  <button type="button" className="neu-btn neu-btn-sm" onClick={copyGeneratedCodes}>
+                  <button type="button" className="neu-btn neu-btn-sm neu-btn-yellow" onClick={copyGeneratedCodes}>
                     <Copy size={14} /> Copy All
                   </button>
                 </div>

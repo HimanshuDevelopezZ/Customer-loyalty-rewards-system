@@ -19,8 +19,8 @@ export function seedDatabase(db = getDb()) {
     const insertUser = db.prepare(
       'INSERT INTO users (name, email, password_hash, role, points_balance) VALUES (?, ?, ?, ?, ?)'
     );
-    const ownerRes = insertUser.run('Aarav Mehta (Factory Owner)', 'owner@boxperk.io', ownerHash, 'owner', 0);
-    const customerRes = insertUser.run('Priya Sharma', 'customer@boxperk.io', customerHash, 'customer', 150);
+    const ownerRes = insertUser.run('Himanshu (Factory Owner)', 'owner@boxperk.io', ownerHash, 'owner', 0);
+    const customerRes = insertUser.run('Himanshu', 'customer@boxperk.io', customerHash, 'customer', 150);
 
     const ownerId = Number(ownerRes.lastInsertRowid);
     const customerId = Number(customerRes.lastInsertRowid);
